@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sweet Pre-Orders | Cakes made for your moments</title>
+  <meta name="description" content="Order a handmade celebration cake, made just for your moment.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="store-page">
+  <div class="announcement">A little sweetness goes a long way <span>✳</span> Pre-order at least 2 days ahead</div>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">s.</span><span>sweet<span class="brand-light">studio</span><small>CAKES & LITTLE CELEBRATIONS</small></span></a>
+    <nav class="main-nav"><a href="#our-cakes">Our cakes</a><a href="#how-it-works">How it works</a><a href="#order">Custom order</a></nav>
+    <div class="header-actions"><a class="text-link" href="#track">Track order</a><div id="nav"><button class="button button-small" onclick="document.getElementById('auth').hidden=false">Sign in</button></div></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> HANDMADE FOR YOUR HAPPY DAYS</p>
+        <h1>A cake as lovely<br>as the <em>moment.</em></h1>
+        <p class="hero-intro">Thoughtful little details. Beautiful flavours. A centrepiece made just for your celebration.</p>
+        <div class="hero-actions"><a class="button" href="#order">Create your cake <span>↗</span></a><a class="under-link" href="#our-cakes">Explore flavours <span>↓</span></a></div>
+        <div class="hero-note"><span class="note-stars">★★★★★</span><span>Made fresh to order, with love.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo"></div><div class="photo-label"><span>THE CELEBRATION EDIT</span><b>Made to make<br>memories.</b></div><div class="round-stamp">BAKED<br>WITH<br>♡</div>
+        <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✳</span>
+      </div>
+    </section>
+
+    <section class="promise-strip" id="how-it-works">
+      <div><span class="promise-icon">✿</span><span><b>Made fresh</b><small>Baked for your date</small></span></div>
+      <div><span class="promise-icon">♡</span><span><b>Made personal</b><small>Your flavour, your style</small></span></div>
+      <div><span class="promise-icon">⌂</span><span><b>Easy collection</b><small>Pickup or local delivery</small></span></div>
+    </section>
+
+    <section class="section-intro" id="our-cakes"><div><p class="eyebrow">A FEW FAVOURITES</p><h2>Find your <em>kind</em> of sweet.</h2></div><p>From rich and chocolatey to soft and classic, choose the flavour that feels like your celebration.</p></section>
+    <section class="flavour-grid" id="flavour-grid">
+      <article class="flavour-card"><div class="flavour-image flavour-chocolate"><span>01</span></div><h3>Chocolate moments</h3><p>Deep, rich and wonderfully indulgent.</p></article>
+      <article class="flavour-card"><div class="flavour-image flavour-vanilla"><span>02</span></div><h3>Soft & classic</h3><p>Light, delicate and always a favourite.</p></article>
+      <article class="flavour-card"><div class="flavour-image flavour-berry"><span>03</span></div><h3>A little celebration</h3><p>Beautiful layers for the sweetest days.</p></article>
+    </section>
+
+    <section class="order-layout" id="order">
+      <div class="order-aside"><p class="eyebrow">LET'S MAKE IT YOURS</p><h2>Your cake,<br><em>your way.</em></h2><p>Tell us a little about what you're dreaming of. We'll prepare it fresh for your chosen day.</p>
+        <div class="aside-detail"><span>01</span><div><b>Choose your flavour</b><small>Pick a favourite and a size.</small></div></div>
+        <div class="aside-detail"><span>02</span><div><b>Add your special touch</b><small>A message, colours or a theme.</small></div></div>
+        <div class="aside-detail"><span>03</span><div><b>Choose a date</b><small>We'll check the day's availability.</small></div></div>
+        <div class="aside-flower">✿</div>
+      </div>
+      <div class="order-panel">
+        <div class="panel-heading"><div><p class="eyebrow">CUSTOM CAKE REQUEST</p><h3>Make an order</h3></div><span class="step-pill">YOUR DETAILS · 01</span></div>
+        <div class="card" id="auth" hidden><div class="auth-heading"><h3>Welcome to Sweet Studio</h3><button class="close-button" onclick="$('auth').hidden=true" aria-label="Close">×</button></div><p class="muted">Sign in or create an account to place your order.</p>
+          <div class="field-grid"><div><label for="an">Your name <small>(for registration)</small></label><input id="an" autocomplete="name" placeholder="Your name"></div><div><label for="ae">Email address</label><input id="ae" type="email" autocomplete="email" placeholder="you@example.com"></div></div>
+          <label for="ap">Password <small>(at least 6 characters)</small></label><input id="ap" type="password" autocomplete="current-password" placeholder="Enter your password"><div class="auth-buttons"><button class="button" onclick="authGo('login')">Sign in</button><button class="button button-outline" onclick="authGo('register')">Create account</button></div><div class="msg err" id="am"></div>
+        </div>
+        <div class="form-section"><div class="form-section-title"><span>1</span><b>The cake</b><i>Pick your delicious details</i></div>
+          <div class="field-grid"><div><label for="fl">Flavour</label><select id="fl"><option>Loading flavours…</option></select></div><div><label for="wt">Cake size</label><select id="wt"></select></div></div>
+          <label for="msg">Message on the cake <small>(up to 40 characters)</small></label><input id="msg" maxlength="40" placeholder="Happy Birthday, Nimali!"><label for="notes">Design notes, theme & colours</label><textarea id="notes" rows="3" placeholder="Tell us about the colours, style or little details you have in mind…"></textarea>
+        </div>
+        <div class="form-section"><div class="form-section-title"><span>2</span><b>When & where</b><i>Choose your preferred date</i></div>
+          <div class="field-grid"><div><label for="date">Collection / delivery date</label><input id="date" type="date"><div id="av" class="msg"></div></div><div><label for="slot">Preferred time slot</label><select id="slot"></select></div></div>
+          <div class="field-grid"><div><label for="nm">Your name</label><input id="nm" autocomplete="name" placeholder="Full name"></div><div><label for="ph">Phone number</label><input id="ph" autocomplete="tel" placeholder="077 123 4567"></div></div>
+          <div class="field-grid"><div><label for="dl">Fulfilment</label><select id="dl"><option value="0">I'll pick it up</option><option value="1">Please deliver</option></select></div><div><label for="pm">Payment method</label><select id="pm"><option value="cod">Cash on pickup / delivery</option><option value="bank">Bank transfer (advance)</option></select></div></div>
+          <div id="adr" hidden><label for="ad">Delivery address</label><input id="ad" placeholder="House number, street, town"></div>
+        </div>
+        <div class="order-submit"><div><small>YOUR ESTIMATED TOTAL</small><strong class="total" id="tot">Rs. 0</strong><span class="total-note">Final confirmation is subject to availability.</span></div><button class="button button-dark" onclick="place()">Place pre-order <span>↗</span></button></div><div class="msg" id="om" role="status"></div>
+      </div>
+    </section>
+
+    <section class="track-section" id="track"><div><p class="eyebrow">ALREADY ORDERED?</p><h2>Your sweet surprise,<br><em>in the making.</em></h2><p>Enter the order code and phone number used at checkout to see the latest update.</p></div><div class="track-box"><label for="tc">Order code</label><input id="tc" placeholder="CK-AB12CD"><label for="tp">Phone number</label><input id="tp" placeholder="Phone used for the order"><button class="button button-dark" onclick="track()">Track my order</button><div id="tr" aria-live="polite"></div></div></section>
+    <section class="card my-orders" id="mine" hidden><div class="panel-heading"><h3>Your orders</h3><span class="step-pill">ACCOUNT</span></div><div id="ml"></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="/"><span class="brand-mark">s.</span><span>sweet<span class="brand-light">studio</span><small>CAKES & LITTLE CELEBRATIONS</small></span></a><p>Little moments deserve lovely cakes. <span>♡</span></p><small>© Sweet Studio · Made with care</small></footer>
+<script>
+const $=id=>document.getElementById(id);let M,U=JSON.parse(localStorage.u||'null');
+const api=async(p,o={})=>{const r=await fetch('/api/'+p,{...o,headers:{'Content-Type':'application/json',Authorization:'Bearer '+(U?.token||'')},body:o.body&&JSON.stringify(o.body)});const d=await r.json();if(!r.ok)throw d.error;return d};
+function nav(){$('nav').innerHTML=U?`<span class="welcome-user">Hi, ${U.name}</span> ${U.role=='admin'?'<a class="text-link" href="admin.html">Dashboard</a>':''} <button class="button button-small button-outline" onclick="localStorage.removeItem('u');location.reload()">Log out</button>`:'<button class="button button-small" onclick="$(\'auth\').hidden=false;$(\'auth\').scrollIntoView({behavior:\'smooth\'})">Sign in</button>';
+ $('mine').hidden=!U;if(U)api('orders/mine').then(o=>$('ml').innerHTML=o.length?'<div class="table-wrap"><table><tr><th>Code</th><th>Cake</th><th>Date</th><th>Total</th><th>Status</th></tr>'+o.map(x=>`<tr><td>${x.code}</td><td>${x.flavor} ${x.weight}kg</td><td>${x.date}</td><td>Rs. ${x.total}</td><td><span class="badge">${x.status}</span></td></tr>`).join('')+'</table></div>':'No orders yet.').catch(()=>{})}
+async function authGo(t){try{const d=await api(t,{method:'POST',body:{name:$('an').value,email:$('ae').value,password:$('ap').value}});U=d;localStorage.u=JSON.stringify(d);location.reload()}catch(e){$('am').textContent=e}}
+function price(){const f=M.flavors.find(x=>x.id==$('fl').value);if(!f)return;const t=Math.round(f.price_per_kg*$('wt').value)+($('dl').value=='1'?M.delivery_fee:0);$('tot').textContent='Rs. '+t.toLocaleString();$('adr').hidden=$('dl').value!='1'}
+async function avail(){if(!$('date').value)return;try{const a=await api('availability?date='+$('date').value);$('av').className='msg '+(a.left?'ok':'err');$('av').textContent=a.left?`${a.left} place(s) available`:'Sorry, this date is fully booked'}catch(e){$('av').textContent=e}}
+async function init(){try{M=await api('menu');$('fl').innerHTML=M.flavors.map(f=>`<option value="${f.id}">${f.name} · Rs. ${f.price_per_kg.toLocaleString()}/kg</option>`).join('');$('wt').innerHTML=M.weights.map(w=>`<option value="${w}">${w} kg</option>`).join('');$('slot').innerHTML=M.slots.map(s=>`<option>${s}</option>`).join('');$('date').min=new Date(Date.now()+M.lead_days*864e5).toISOString().slice(0,10);['fl','wt','dl'].forEach(i=>$(i).onchange=price);$('date').onchange=avail;price();nav()}catch(e){$('om').textContent='Could not load the menu. Please refresh the page.'}}
+async function place(){if(!U){$('auth').hidden=false;$('auth').scrollIntoView({behavior:'smooth'});return}
+ try{const d=await api('orders',{method:'POST',body:{flavor_id:+$('fl').value,weight:+$('wt').value,message:$('msg').value,notes:$('notes').value,date:$('date').value,slot:$('slot').value,name:$('nm').value,phone:$('ph').value,delivery:$('dl').value=='1',address:$('ad').value,payment_method:$('pm').value}});$('om').className='msg ok';$('om').textContent=`Your order is in! Code ${d.code} · Total Rs. ${d.total}. Save your code to track your cake.`;nav()}catch(e){$('om').className='msg err';$('om').textContent=e}}
+async function track(){try{const o=await api(`track/${$('tc').value}?phone=${encodeURIComponent($('tp').value)}`);$('tr').innerHTML=`<div class="track-result"><b>${o.flavor} ${o.weight}kg</b><span>For ${o.date} · ${o.slot}</span><span class="badge">${o.status}</span><small>Payment: ${o.payment_status}</small></div>`}catch(e){$('tr').innerHTML=`<p class="msg err">${e}</p>`}}
+init();
+</script>
+</body></html>
